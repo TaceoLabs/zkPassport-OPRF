@@ -3952,13 +3952,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "metrics"
+version = "0.25.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "eb1b882a87a42420c952fbb7173ff4fa5d380b51eb26c95bf77435811201db7a"
+dependencies = [
+ "portable-atomic",
+ "rapidhash",
+]
+
+[[package]]
 name = "metrics-exporter-statsd"
 version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "57971e32cdee88619fb6c673fd89cfd37c12f2dd7c187fb400b7aae0ede0ed9e"
 dependencies = [
  "cadence",
- "metrics",
+ "metrics 0.24.6",
  "thiserror 1.0.69",
 ]
 
@@ -6038,7 +6048,7 @@ dependencies = [
  "eyre",
  "http",
  "jiff 1.0.0",
- "metrics",
+ "metrics 0.24.6",
  "moka",
  "parking_lot",
  "rand 0.8.6",
@@ -6163,7 +6173,7 @@ dependencies = [
  "config",
  "eyre",
  "jiff 1.0.0",
- "metrics",
+ "metrics 0.25.1",
  "reqwest",
  "ruint",
  "rustls",
@@ -6225,7 +6235,7 @@ dependencies = [
  "dirs",
  "eyre",
  "http",
- "metrics",
+ "metrics 0.24.6",
  "metrics-exporter-statsd",
  "opentelemetry",
  "opentelemetry-datadog",
